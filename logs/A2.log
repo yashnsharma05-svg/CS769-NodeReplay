@@ -69,7 +69,9 @@ Node 4 evaluation tokens: 256000
 ============================================================
 Evaluating base model theta_0
 ============================================================
-Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 5308.09it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 5308.09it/s]
 
 General baseline...
 General loss: 2.3145
@@ -97,7 +99,9 @@ RUN | global rho=0.00 | seed=42
 ============================================================
 
 Starting federated training...
-Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4923.47it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4923.47it/s]
 
 ===== ROUND 1/10 =====
 
@@ -4440,7 +4444,9 @@ RUN | global rho=0.00 | seed=43
 ============================================================
 
 Starting federated training...
-Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 5065.40it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 5065.40it/s]
 
 ===== ROUND 1/10 =====
 
@@ -8783,7 +8789,9 @@ RUN | global rho=0.00 | seed=44
 ============================================================
 
 Starting federated training...
-Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 5178.72it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 5178.72it/s]
 
 ===== ROUND 1/10 =====
 
@@ -13135,7 +13143,9 @@ RUN | global rho=0.05 | seed=42
 ============================================================
 
 Starting federated training...
-Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 5059.22it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 5059.22it/s]
 
 ===== ROUND 1/10 =====
 
@@ -17478,7 +17488,9 @@ RUN | global rho=0.05 | seed=43
 ============================================================
 
 Starting federated training...
-Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4299.20it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4299.20it/s]
 
 ===== ROUND 1/10 =====
 
@@ -21821,7 +21833,9 @@ RUN | global rho=0.05 | seed=44
 ============================================================
 
 Starting federated training...
-Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 5145.23it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 5145.23it/s]
 
 ===== ROUND 1/10 =====
 
@@ -26169,7 +26183,9 @@ RUN | global rho=0.10 | seed=42
 ============================================================
 
 Starting federated training...
-Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4849.57it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4849.57it/s]
 
 ===== ROUND 1/10 =====
 
@@ -30512,7 +30528,9 @@ RUN | global rho=0.10 | seed=43
 ============================================================
 
 Starting federated training...
-Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4962.72it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4962.72it/s]
 
 ===== ROUND 1/10 =====
 
@@ -34855,7 +34873,9 @@ RUN | global rho=0.10 | seed=44
 ============================================================
 
 Starting federated training...
-Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4271.88it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4271.88it/s]
 
 ===== ROUND 1/10 =====
 
@@ -39203,7 +39223,9 @@ RUN | global rho=0.20 | seed=42
 ============================================================
 
 Starting federated training...
-Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4937.41it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4937.41it/s]
 
 ===== ROUND 1/10 =====
 
@@ -43546,7 +43568,9 @@ RUN | global rho=0.20 | seed=43
 ============================================================
 
 Starting federated training...
-Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4561.62it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4561.62it/s]
 
 ===== ROUND 1/10 =====
 
@@ -47889,7 +47913,9 @@ RUN | global rho=0.20 | seed=44
 ============================================================
 
 Starting federated training...
-Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4172.81it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4172.81it/s]
 
 ===== ROUND 1/10 =====
 
@@ -52237,7 +52263,9 @@ RUN | global rho=0.40 | seed=42
 ============================================================
 
 Starting federated training...
-Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4933.20it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4933.20it/s]
 
 ===== ROUND 1/10 =====
 
@@ -56580,7 +56608,9 @@ RUN | global rho=0.40 | seed=43
 ============================================================
 
 Starting federated training...
-Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4898.36it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4898.36it/s]
 
 ===== ROUND 1/10 =====
 
@@ -60923,7 +60953,9 @@ RUN | global rho=0.40 | seed=44
 ============================================================
 
 Starting federated training...
-Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4506.22it/s]
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4506.22it/s]
 
 ===== ROUND 1/10 =====
 
@@ -65345,3 +65377,4 @@ Recorded:
 Results: ./experiments/results/experimentA2
 Checkpoints: ./experiments/checkpoints/experimentA2
 ============================================================
+cp -r experiments/results/experimentA2 ~/A2_backup_$(date +%F

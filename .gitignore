@@ -5,7 +5,6 @@ __pycache__/
 pretrained/
 
 experiments/checkpoints/
-experiments/pilot/*/model.safetensors
 
 *.pt
 *.pth
