@@ -138,9 +138,8 @@ The following table reports the mean general-domain forgetting across the three 
 Forgetting is defined as:
 
 \[
-\Delta L_{\text{general}}
-=
-L_{\text{after}}-L_{\text{before}}
+\Delta L_{\text{general}} =
+L_{\text{after}} - L_{\text{before}}
 \]
 
 A lower value indicates less increase in general-domain loss.
